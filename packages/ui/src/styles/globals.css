@@ -117,11 +117,8 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
+.navbar {
+  @apply bg-gradient-to-r from-[#d34258] via-[#9f279d] to-[#700fd9] text-white ;
 }
+
+
