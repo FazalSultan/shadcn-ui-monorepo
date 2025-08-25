@@ -44,3 +44,5 @@ export const items: Item[] = [
 export function getItemBySlug(slug: string) {
   return items.find((i) => i.slug === slug);
 }
+
+

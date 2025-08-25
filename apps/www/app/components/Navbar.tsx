@@ -2,8 +2,8 @@
 import Link from "next/link";
 import SignOut from "./SignOut";
 import { useState } from "react";
-import { Menu, X } from "lucide-react"; 
-import { Mountain } from "lucide-react"; 
+import { Menu, X } from "lucide-react";
+import { Mountain } from "lucide-react";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -11,15 +11,12 @@ const Navbar = () => {
   return (
     <nav className="   px-4 h-16 flex items-center justify-between relative shadow">
       <div className="text-2xl font-semibold cursor-pointer flex items-center justify-center gap-2">
-        <Link href="/">TRIPS Travel    </Link>
+        <Link href="/">TRIPS Travel </Link>
         <Mountain />
       </div>
 
       <ul className="hidden md:flex gap-7 font-bold items-center">
-        <li>
-          <Link href='/dashboard'>Blogs</Link>
-          
-          </li>
+        <li>Blogs</li>
         <li>Sports</li>
         <li>Travel</li>
         <li>
@@ -42,7 +39,6 @@ const Navbar = () => {
         </ul>
       )}
     </nav>
-
   );
 };
 

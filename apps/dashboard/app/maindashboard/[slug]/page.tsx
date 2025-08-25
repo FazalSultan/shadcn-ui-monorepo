@@ -1,6 +1,6 @@
 
 import { notFound } from "next/navigation";
-import { getItemBySlug, items } from "@/app/lib/dashboard-items"; 
+import { getItemBySlug, items } from "@/app/lib/dashboard-items";
 import type { Metadata } from "next";
 
 type PageProps = {
@@ -34,3 +34,5 @@ export default function ItemDetailPage({ params }: PageProps) {
     </div>
   );
 }
+
+

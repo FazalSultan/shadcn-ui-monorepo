@@ -40,7 +40,7 @@ const MainContent = () => {
   };
 
   return (
-    <main>
+    <main className="border-2 border-red-700">
       <div className="bngroup flex justify-end gap-1">
         <Button
           variant="default"
@@ -106,7 +106,7 @@ const MainContent = () => {
                     ? `flex flex-col gap-4 justify-start -mt-7`
                     : "flex gap-4 justify-start"
                 }`}
-                onClick={(e) => e.stopPropagation()} // ← prevent card click when using actions
+                onClick={(e) => e.stopPropagation()} 
               >
                 <div className="view cursor-pointer" title="View">
                   <Eye size={21} />

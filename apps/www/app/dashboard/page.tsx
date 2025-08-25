@@ -7,7 +7,7 @@ import Navbar from "../components/Navbar";
 
 export default  function DashboardPage() {
   return (
-    <div className="container mx-auto bg-gradient-to-br from-purple-100 via-gray-100 to-blue-100">
+    <div className="container mx-auto bg-gradient-to-br from-purple-100 via-gray-100 to-blue-100 ">
     <Navbar />
      <HeroSlider />
      <Category />

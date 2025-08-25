@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Navbar from "../components/Navbar";
-import SideBar from "../components/SideBar";
+import SideBar from "@/app/components/SideBar";
 
 export default function DashboardLayout({
   children,
@@ -14,12 +13,9 @@ export default function DashboardLayout({
 
   return (
     <div className="flex flex-col bg-gray-300 h-screen">
-      <Navbar />
-
       <div className="flex flex-1">
         <SideBar isSidebarOpen={isSidebarOpen} toggleSidebar={toggleSidebar} />
 
-        {/* Main content passed from page.tsx */}
         <main
           className={`transition-all duration-300 flex-1 p-3 ${
             isSidebarOpen ? "ml-0" : "ml-0"
@@ -31,3 +27,5 @@ export default function DashboardLayout({
     </div>
   );
 }
+
+
